@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+
+{% block title %}Bem-vindo | Room Management{% endblock %}
+
+{% block content %}
+<section class="bg-primary text-white py-5">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <h1 class="display-4 fw-bold mb-3">Bem-vindo ao Room Management</h1>
+                <p class="lead mb-4">
+                    Sistema completo para gerenciamento de salas. Organize reservas, controle disponibilidade
+                    e otimize o uso dos seus espaços de forma simples e eficiente.
+                </p>
+                <a href="#features" class="btn btn-light btn-lg px-4 me-2">
+                    <i class="bi bi-arrow-down-circle"></i> Saiba Mais
+                </a>
+            </div>
+            <div class="col-lg-5 text-center d-none d-lg-block">
+                <i class="bi bi-calendar2-check display-1" style="font-size: 10rem; opacity: 0.3;"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Funcionalidades</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-center p-4">
+                    <div class="card-body">
+                        <i class="bi bi-door-open text-primary display-4 mb-3"></i>
+                        <h5 class="card-title fw-bold">Gestão de Salas</h5>
+                        <p class="card-text text-muted">
+                            Cadastre e gerencie todas as salas disponíveis com informações detalhadas sobre capacidade e recursos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-center p-4">
+                    <div class="card-body">
+                        <i class="bi bi-calendar-event text-primary display-4 mb-3"></i>
+                        <h5 class="card-title fw-bold">Reservas</h5>
+                        <p class="card-text text-muted">
+                            Realize reservas de forma rápida e intuitiva, evitando conflitos de horários automaticamente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-center p-4">
+                    <div class="card-body">
+                        <i class="bi bi-graph-up text-primary display-4 mb-3"></i>
+                        <h5 class="card-title fw-bold">Relatórios</h5>
+                        <p class="card-text text-muted">
+                            Acompanhe métricas de utilização e gere relatórios para otimizar o uso dos espaços.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-light py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-3">Pronto para começar?</h2>
+        <p class="lead text-muted mb-4">
+            Comece a gerenciar suas salas de forma inteligente agora mesmo.
+        </p>
+        <a href="#" class="btn btn-primary btn-lg px-5">
+            <i class="bi bi-rocket-takeoff"></i> Começar
+        </a>
+    </div>
+</section>
+{% endblock %}
